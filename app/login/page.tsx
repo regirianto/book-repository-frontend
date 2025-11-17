@@ -79,14 +79,8 @@ export default function LoginPage() {
   };
 
   return (
-    // Gunakan React.Fragment untuk membungkus style dan div
     <>
-      {/* Tag <style> ini akan menyuntikkan CSS ke dalam <head>
-        Kita gunakan dangerouslySetInnerHTML untuk memasukkan string CSS
-      */}
       <style dangerouslySetInnerHTML={{ __html: gradientStyle }} />
-
-      {/* Terapkan kelas .animated-gradient di sini */}
       <div className="min-h-screen flex items-center justify-center p-4 animated-gradient">
         <Card
           className="w-full max-w-md p-8 bg-black/20 backdrop-blur-lg border border-white/10 
